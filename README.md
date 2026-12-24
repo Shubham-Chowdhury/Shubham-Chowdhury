@@ -111,23 +111,11 @@
 
 <br>
 
-<h3 align="center">
-  B.Tech CSE (AI &amp; ML) student interested in Artificial Intelligence, Machine Learning, and Machine Learning Research.
-</h3>
-
-<h3 align="center">
-  Passionate about designing intelligent systems, exploring algorithms, and engineering solutions to real-world problems. Interested in the intersection of AI, computational intelligence, and emerging machine learning techniques.
-</h3>
-
-<h3 align="center">
-  Currently exploring deep learning, machine learning research, backend systems, and data structures &amp; algorithms.
-</h3>
-
 <div align="center">
-  <blockquote>
-    <h3 align="center">Building systems, understanding fundamentals, and pushing the boundaries of intelligent computing.</h3>
-  </blockquote>
+  <img src="assets/about_card_silver.svg" alt="About Shubham Chowdhury" width="100%" />
 </div>
+
+<br>
 
 <p align="center">
   <img src="https://img.shields.io/badge/CSE_(AI/ML)-Student-CBD5E1?style=for-the-badge&logo=github&logoColor=black&labelColor=0D1117" alt="CSE AI/ML Badge" />
