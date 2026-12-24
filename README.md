@@ -12,29 +12,29 @@
 <br>
 
 <div align="center">
-  <a href="https://github.com/Shubham-Chowdhury/DSA_CPP" title="C++ — Used in: DSA_CPP, SpeedSense-EV"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="C — Used in: SpeedSense-EV (embedded firmware)"><img src="https://skillicons.dev/icons?i=c" alt="C" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/career-os" title="Python — Used in: career-os, Hydra, CallForRescue, Setu, SpeedSense-EV, Design-Thinking-Project"><img src="https://skillicons.dev/icons?i=py" alt="Python" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/Portfolio" title="TypeScript — Used in: Portfolio, TenderPaw, Hydra, CallForRescue"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/Design-Thinking-Project" title="JavaScript — Used in: Design-Thinking-Project (CrowdPulse), Portfolio, TenderPaw, Vet-Clinic"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/Vet-Clinic" title="HTML — Used in: Portfolio, TenderPaw, Vet-Clinic, CSE121, Design-Thinking-Project"><img src="https://skillicons.dev/icons?i=html" alt="HTML" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/CSE121" title="CSS — Used in: Portfolio, TenderPaw, Vet-Clinic, CSE121"><img src="https://skillicons.dev/icons?i=css" alt="CSS" height="60" /></a>
+  <a href="https://github.com/Shubham-Chowdhury/DSA_CPP" title="C++ — Used in: DSA_CPP, SpeedSense-EV"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="C — Used in: SpeedSense-EV (embedded firmware)"><img src="https://skillicons.dev/icons?i=c" alt="C" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/career-os" title="Python — Used in: career-os, Hydra, CallForRescue, Setu, SpeedSense-EV, Design-Thinking-Project"><img src="https://skillicons.dev/icons?i=py" alt="Python" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/Portfolio" title="TypeScript — Used in: Portfolio, TenderPaw, Hydra, CallForRescue"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/Design-Thinking-Project" title="JavaScript — Used in: Design-Thinking-Project (CrowdPulse), Portfolio, TenderPaw, Vet-Clinic"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/Vet-Clinic" title="HTML — Used in: Portfolio, TenderPaw, Vet-Clinic, CSE121, Design-Thinking-Project"><img src="https://skillicons.dev/icons?i=html" alt="HTML" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/CSE121" title="CSS — Used in: Portfolio, TenderPaw, Vet-Clinic, CSE121"><img src="https://skillicons.dev/icons?i=css" alt="CSS" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/Hydra" title="React 19 — Used in: Portfolio, TenderPaw, Hydra, CallForRescue"><img src="https://skillicons.dev/icons?i=react" alt="React" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/TenderPaw" title="Vite — Used in: Portfolio, TenderPaw, Hydra, CallForRescue"><img src="https://skillicons.dev/icons?i=vite" alt="Vite" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/Portfolio" title="Tailwind CSS — Used in: Portfolio, Hydra"><img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/CallForRescue" title="FastAPI — Used in: Hydra, CallForRescue, Design-Thinking-Project"><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" height="56" /></a>
   <br><br>
-  <a href="https://github.com/Shubham-Chowdhury/Hydra" title="React 19 — Used in: Portfolio, TenderPaw, Hydra, CallForRescue"><img src="https://skillicons.dev/icons?i=react" alt="React" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/TenderPaw" title="Vite — Used in: Portfolio, TenderPaw, Hydra, CallForRescue"><img src="https://skillicons.dev/icons?i=vite" alt="Vite" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/Portfolio" title="Tailwind CSS — Used in: Portfolio, Hydra"><img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/CallForRescue" title="FastAPI — Used in: Hydra, CallForRescue, Design-Thinking-Project"><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/CallForRescue" title="Vitest — Used in: CallForRescue"><img src="https://skillicons.dev/icons?i=vitest" alt="Vitest" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="PyTorch & YOLOv8 — Used in: SpeedSense-EV"><img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/Setu" title="scikit-learn — Used in: career-os, Setu"><img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" height="60" /></a>
-  <br><br>
-  <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="OpenCV — Used in: SpeedSense-EV"><img src="https://skillicons.dev/icons?i=opencv" alt="OpenCV" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="Arduino / ESP32 (PlatformIO) — Used in: SpeedSense-EV"><img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="Raspberry Pi — Embedded integration (SpeedSense-EV)"><img src="https://skillicons.dev/icons?i=raspberrypi" alt="Raspberry Pi" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury?tab=repositories" title="PostgreSQL — Database systems foundation"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury?tab=repositories" title="Git — Used across all repositories"><img src="https://skillicons.dev/icons?i=git" alt="Git" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury?tab=repositories" title="GitHub — Used across all repositories (Actions, Workflows, Profile)"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="60" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Shubham-Chowdhury?tab=repositories" title="VS Code — Primary editor across all projects"><img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" height="60" /></a>
+  <a href="https://github.com/Shubham-Chowdhury/CallForRescue" title="Vitest — Used in: CallForRescue"><img src="https://skillicons.dev/icons?i=vitest" alt="Vitest" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="PyTorch & YOLOv8 — Used in: SpeedSense-EV"><img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/Setu" title="scikit-learn — Used in: career-os, Setu"><img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="OpenCV — Used in: SpeedSense-EV"><img src="https://skillicons.dev/icons?i=opencv" alt="OpenCV" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="Arduino / ESP32 (PlatformIO) — Used in: SpeedSense-EV"><img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="Raspberry Pi — Embedded integration (SpeedSense-EV)"><img src="https://skillicons.dev/icons?i=raspberrypi" alt="Raspberry Pi" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury?tab=repositories" title="PostgreSQL — Database systems foundation"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury?tab=repositories" title="Git — Used across all repositories"><img src="https://skillicons.dev/icons?i=git" alt="Git" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury?tab=repositories" title="GitHub — Used across all repositories"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/Shubham-Chowdhury/blob/main/.github/workflows/snake.yml" title="GitHub Actions — Used in: Shubham-Chowdhury, career-os"><img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" height="56" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury?tab=repositories" title="VS Code — Primary editor across all projects"><img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" height="56" /></a>
 </div>
 
 <br>
