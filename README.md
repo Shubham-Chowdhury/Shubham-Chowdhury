@@ -112,7 +112,7 @@
 <br>
 
 <div align="center">
-  <img src="assets/about_card_silver.svg" alt="About Shubham Chowdhury" width="100%" />
+  <img src="assets/about_text_silver.svg" alt="About Shubham Chowdhury" width="100%" />
 </div>
 
 <br>
