@@ -103,10 +103,8 @@
 
 <br>
 
-<h3 align="center">Hi I am</h3>
-
 <div align="center">
-  <img src="assets/shubham_chowdhury_silver.svg" alt="Shubham Chowdhury" width="75%" />
+  <img src="assets/intro_header_silver.svg" alt="Hi I am Shubham Chowdhury" width="90%" />
 </div>
 
 <br>
