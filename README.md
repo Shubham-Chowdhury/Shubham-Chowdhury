@@ -26,31 +26,37 @@
 
 <table width="100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td width="65%" valign="top">
+    <td width="65%" valign="middle">
       <h3>✨ About Me</h3>
       <p>
-        Hi! I'm <b>Shubham Chowdhury</b>, a <b>Computer Science & Engineering</b> student specializing in <b>Artificial Intelligence & Machine Learning</b>. I am currently focusing on strengthening my core programming fundamentals, mastering Data Structures & Algorithms with C++, and building practical AI/ML and embedded software systems.
+        B.Tech CSE (AI &amp; ML) student interested in <b>Artificial Intelligence, Machine Learning, and Machine Learning Research</b>.
       </p>
-      <ul>
-        <li>🎓 <b>Education:</b> Currently pursuing B.Tech in CSE (AI/ML) and entering my 2nd year.</li>
-        <li>💻 <b>Current Focus:</b> Mastering Data Structures & Algorithms (DSA) and problem-solving using C++.</li>
-        <li>🤖 <b>AI & Machine Learning:</b> Exploring AI/ML workflows, computer vision, and real-world intelligent systems.</li>
-        <li>🚀 <b>Featured Project:</b> Developing <b>SpeedSense EV</b> — an AI-based intelligent speed governance system using YOLOv8 computer vision to detect speed-limit signs and control vehicle velocity dynamically.</li>
-        <li>🔧 <b>Embedded & Hardware:</b> Integrating AI models with embedded hardware such as Raspberry Pi, ESP32, GPS modules, and motor control.</li>
-        <li>📚 <b>Engineering Philosophy:</b> Focused on understanding core fundamentals and practical engineering rather than surface-level tech stacks.</li>
-        <li>🎯 <b>Long-Term Goal:</b> Aspiring Software Engineer building strong technical capabilities to excel in competitive programming, software engineering placements, and target top tech companies like Microsoft.</li>
-      </ul>
+      <p>
+        Passionate about designing intelligent systems, exploring algorithms, and engineering solutions to real-world problems. Interested in the intersection of AI, computational intelligence, and emerging machine learning techniques.
+      </p>
+      <p>
+        Currently exploring deep learning, machine learning research, backend systems, and data structures &amp; algorithms.
+      </p>
+      <blockquote>
+        <p><b>Building systems, understanding fundamentals, and pushing the boundaries of intelligent computing.</b></p>
+      </blockquote>
+      <p>
+        <img src="https://img.shields.io/badge/Focus-Deep_Learning-0A4BFF?style=flat-square&labelColor=0D1117" alt="Deep Learning" />
+        <img src="https://img.shields.io/badge/Interest-ML_Research-1E78FF?style=flat-square&labelColor=0D1117" alt="ML Research" />
+        <img src="https://img.shields.io/badge/Core-Backend_Systems-0A4BFF?style=flat-square&labelColor=0D1117" alt="Backend Systems" />
+        <img src="https://img.shields.io/badge/Practice-DSA_%26_Algorithms-1E78FF?style=flat-square&labelColor=0D1117" alt="DSA & Algorithms" />
+      </p>
     </td>
     <td width="35%" align="center" valign="middle">
       <a href="https://github.com/Shubham-Chowdhury" target="_blank" title="⚡ Click to visit Shubham's GitHub Profile">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/profile_avatar.jpg">
           <source media="(prefers-color-scheme: light)" srcset="assets/hero_banner.jpg">
-          <img src="assets/profile_avatar.jpg" width="92%" style="border-radius: 20px; border: 2px solid #FF2A2A; box-shadow: 0 0 25px rgba(255, 42, 42, 0.6); margin-bottom: 8px;" alt="Shubham Chowdhury Avatar" />
+          <img src="assets/profile_avatar.jpg" width="92%" style="border-radius: 20px; border: 2px solid #1E78FF; box-shadow: 0 0 25px rgba(10, 75, 255, 0.6); margin-bottom: 8px;" alt="Shubham Chowdhury Avatar" />
         </picture>
       </a>
       <br>
-      <img src="https://img.shields.io/badge/CSE_(AI/ML)-Student-FF2A2A?style=for-the-badge&logo=github&logoColor=white" alt="CSE AI/ML Badge" />
+      <img src="https://img.shields.io/badge/CSE_(AI/ML)-Student-0A4BFF?style=for-the-badge&logo=github&logoColor=white" alt="CSE AI/ML Badge" />
     </td>
   </tr>
 </table>
