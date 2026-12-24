@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 110" width="600" height="110" role="img" aria-label="Shubham">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 110" width="860" height="110" role="img" aria-label="Shubham Chowdhury">
   <defs>
     <!-- Deep dark-blue outer glow around even light-blue text -->
-    <filter id="darkBlueGlow" x="-30%" y="-60%" width="160%" height="220%">
+    <filter id="darkBlueGlow" x="-25%" y="-60%" width="150%" height="220%">
       <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b1" />
       <feColorMatrix in="b1" type="matrix"
         values="0 0 0 0 0.05
@@ -31,16 +31,16 @@
     <style>
       .name {
         font-family: 'Segoe UI', 'Inter', 'SF Pro Display', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
-        font-size: 64px;
+        font-size: 56px;
         font-weight: 800;
-        letter-spacing: 6px;
+        letter-spacing: 4px;
         fill: #7DD3FC;
       }
       .glow-halo {
         font-family: 'Segoe UI', 'Inter', 'SF Pro Display', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
-        font-size: 64px;
+        font-size: 56px;
         font-weight: 800;
-        letter-spacing: 6px;
+        letter-spacing: 4px;
         fill: #0A4BFF;
         animation: pulseGlow 3s ease-in-out infinite;
       }
@@ -53,11 +53,11 @@
 
   <!-- Deep dark-blue glowing halo -->
   <text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" class="glow-halo" filter="url(#darkBlueGlow)">
-    Shubham
+    Shubham Chowdhury
   </text>
 
   <!-- Crisp even light-blue foreground text -->
   <text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" class="name">
-    Shubham
+    Shubham Chowdhury
   </text>
 </svg>

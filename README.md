@@ -5,7 +5,7 @@
 <br>
 
 <div align="center">
-  <img src="assets/shubham_glow.svg" alt="Shubham" width="55%" />
+  <img src="assets/shubham_chowdhury_glow.svg" alt="Shubham Chowdhury" width="75%" />
 </div>
 
 <br>
