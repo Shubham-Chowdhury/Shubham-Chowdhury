@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 110" width="860" height="110" role="img" aria-label="Shubham Chowdhury">
   <defs>
-    <!-- Deep dark-blue outer glow around even light-blue text -->
-    <filter id="darkBlueGlow" x="-25%" y="-60%" width="150%" height="220%">
+    <!-- Soft glowing silver/platinum outer glow around crisp even light-silver text -->
+    <filter id="silverTextGlow" x="-25%" y="-60%" width="150%" height="220%">
       <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b1" />
       <feColorMatrix in="b1" type="matrix"
-        values="0 0 0 0 0.05
-                0 0 0 0 0.35
-                0 0 0 0 1
+        values="0 0 0 0 0.88
+                0 0 0 0 0.91
+                0 0 0 0 0.95
                 0 0 0 0.95 0" result="c1" />
       <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="b2" />
       <feColorMatrix in="b2" type="matrix"
-        values="0 0 0 0 0.02
-                0 0 0 0 0.22
-                0 0 0 0 0.95
+        values="0 0 0 0 0.58
+                0 0 0 0 0.64
+                0 0 0 0 0.72
                 0 0 0 0.85 0" result="c2" />
       <feGaussianBlur in="SourceGraphic" stdDeviation="18" result="b3" />
       <feColorMatrix in="b3" type="matrix"
-        values="0 0 0 0 0.01
-                0 0 0 0 0.14
-                0 0 0 0 0.78
+        values="0 0 0 0 0.39
+                0 0 0 0 0.45
+                0 0 0 0 0.55
                 0 0 0 0.7 0" result="c3" />
       <feMerge>
         <feMergeNode in="c3" />
@@ -34,14 +34,14 @@
         font-size: 56px;
         font-weight: 800;
         letter-spacing: 4px;
-        fill: #7DD3FC;
+        fill: #F1F5F9;
       }
       .glow-halo {
         font-family: 'Segoe UI', 'Inter', 'SF Pro Display', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
         font-size: 56px;
         font-weight: 800;
         letter-spacing: 4px;
-        fill: #0A4BFF;
+        fill: #CBD5E1;
         animation: pulseGlow 3s ease-in-out infinite;
       }
       @keyframes pulseGlow {
@@ -51,12 +51,12 @@
     </style>
   </defs>
 
-  <!-- Deep dark-blue glowing halo -->
-  <text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" class="glow-halo" filter="url(#darkBlueGlow)">
+  <!-- Silver glowing halo -->
+  <text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" class="glow-halo" filter="url(#silverTextGlow)">
     Shubham Chowdhury
   </text>
 
-  <!-- Crisp even light-blue foreground text -->
+  <!-- Crisp even light-silver foreground text -->
   <text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" class="name">
     Shubham Chowdhury
   </text>

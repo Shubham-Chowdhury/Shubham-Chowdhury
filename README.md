@@ -103,21 +103,23 @@
 
 <br>
 
+<h3 align="center">Hi I am</h3>
+
 <div align="center">
-  <img src="assets/shubham_chowdhury_glow.svg" alt="Shubham Chowdhury" width="75%" />
+  <img src="assets/shubham_chowdhury_silver.svg" alt="Shubham Chowdhury" width="75%" />
 </div>
 
 <br>
 
 <div align="center">
-  <a href="https://github.com/Shubham-Chowdhury"><img src="https://komarev.com/ghpvc/?username=Shubham-Chowdhury&color=0A4BFF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" /></a>
-  <a href="https://github.com/Shubham-Chowdhury?tab=followers"><img src="https://img.shields.io/github/followers/Shubham-Chowdhury?label=FOLLOWERS&logo=github&style=for-the-badge&color=1E78FF&labelColor=1F1F1F" alt="GitHub Followers" /></a>
-  <a href="https://github.com/Shubham-Chowdhury?tab=repositories"><img src="https://img.shields.io/github/stars/Shubham-Chowdhury?label=TOTAL+STARS&logo=github&style=for-the-badge&color=7DD3FC&labelColor=1F1F1F" alt="GitHub Stars" /></a>
+  <a href="https://github.com/Shubham-Chowdhury"><img src="https://komarev.com/ghpvc/?username=Shubham-Chowdhury&color=64748B&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" /></a>
+  <a href="https://github.com/Shubham-Chowdhury?tab=followers"><img src="https://img.shields.io/github/followers/Shubham-Chowdhury?label=FOLLOWERS&logo=github&style=for-the-badge&color=94A3B8&labelColor=0D1117" alt="GitHub Followers" /></a>
+  <a href="https://github.com/Shubham-Chowdhury?tab=repositories"><img src="https://img.shields.io/github/stars/Shubham-Chowdhury?label=TOTAL+STARS&logo=github&style=for-the-badge&color=E2E8F0&labelColor=0D1117" alt="GitHub Stars" /></a>
 </div>
 
 <br>
 
-<h2 align="center">✨ About Me</h2>
+<h2 align="center">About Me</h2>
 
 <p align="center">
   B.Tech CSE (AI &amp; ML) student interested in <b>Artificial Intelligence, Machine Learning, and Machine Learning Research</b>.
@@ -136,6 +138,10 @@
     <p><b>Building systems, understanding fundamentals, and pushing the boundaries of intelligent computing.</b></p>
   </blockquote>
 </div>
+
+<p align="center">
+  <i>You can also call me <b>ShadeC</b></i>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/CSE_(AI/ML)-Student-CBD5E1?style=for-the-badge&logo=github&logoColor=black&labelColor=0D1117" alt="CSE AI/ML Badge" />
