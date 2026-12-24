@@ -139,6 +139,14 @@
 </p>
 
 <br>
+<br>
+
+<div align="center">
+  <img src="assets/silver_flame_divider.svg" alt="" width="100%" />
+</div>
+
+<br>
+<br>
 
 <h2 align="center">📊 GitHub Activity & Statistics</h2>
 
