@@ -111,8 +111,6 @@
 
 <br>
 
-<h2 align="center">About Me</h2>
-
 <p align="center">
   B.Tech CSE (AI &amp; ML) student interested in <b>Artificial Intelligence, Machine Learning, and Machine Learning Research</b>.
 </p>
