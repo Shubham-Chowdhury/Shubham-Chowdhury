@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero_animation_blue_rose.gif" alt="Shubham Chowdhury Hero Animation" width="100%" style="border-radius: 12px; width: 100%; height: 280px; max-height: 280px; object-fit: cover; box-shadow: 0 8px 32px rgba(255, 42, 42, 0.4);" />
+  <img src="assets/hero_animation_blue_rose.gif" alt="Shubham Chowdhury Hero Animation" width="100%" style="border-radius: 12px; width: 100%; height: 280px; max-height: 280px; object-fit: cover; box-shadow: 0 8px 32px rgba(10, 75, 255, 0.4);" />
 </div>
 
 <br>
@@ -12,13 +12,13 @@
 
 <div align="center">
   <a href="https://github.com/Shubham-Chowdhury">
-    <img src="https://komarev.com/ghpvc/?username=Shubham-Chowdhury&color=FF2A2A&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=Shubham-Chowdhury&color=0A4BFF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury?tab=followers">
-    <img src="https://img.shields.io/github/followers/Shubham-Chowdhury?label=FOLLOWERS&logo=github&style=for-the-badge&color=FF4D4D&labelColor=1F1F1F" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/Shubham-Chowdhury?label=FOLLOWERS&logo=github&style=for-the-badge&color=1E78FF&labelColor=1F1F1F" alt="GitHub Followers" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Shubham-Chowdhury?label=TOTAL+STARS&logo=github&style=for-the-badge&color=FF7F7F&labelColor=1F1F1F" alt="GitHub Stars" />
+    <img src="https://img.shields.io/github/stars/Shubham-Chowdhury?label=TOTAL+STARS&logo=github&style=for-the-badge&color=7DD3FC&labelColor=1F1F1F" alt="GitHub Stars" />
   </a>
 </div>
 
@@ -132,90 +132,90 @@
 <div align="center">
   <!-- Languages -->
   <a href="https://github.com/Shubham-Chowdhury/DSA_CPP" title="C++ — Used in: DSA_CPP, SpeedSense-EV">
-    <img src="https://img.shields.io/badge/C%2B%2B-FF2A2A?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+    <img src="https://img.shields.io/badge/C%2B%2B-0A4BFF?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/career-os" title="Python — Used in: career-os, Hydra, CallForRescue, Setu, SpeedSense-EV">
-    <img src="https://img.shields.io/badge/Python-FF2A2A?style=flat-square&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/Python-0A4BFF?style=flat-square&logo=python&logoColor=white" alt="Python" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/Portfolio" title="TypeScript — Used in: Portfolio, TenderPaw, Hydra">
-    <img src="https://img.shields.io/badge/TypeScript-FF2A2A?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/TypeScript-0A4BFF?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/Design-Thinking-Project" title="JavaScript — Used in: Design-Thinking-Project, Portfolio, TenderPaw, Vet-Clinic">
-    <img src="https://img.shields.io/badge/JavaScript-FF2A2A?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/JavaScript-0A4BFF?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
   </a>
   <br>
   <!-- Frontend & Visualization -->
   <a href="https://github.com/Shubham-Chowdhury/Hydra" title="React 19 — Used in: Portfolio, TenderPaw, Hydra, CallForRescue">
-    <img src="https://img.shields.io/badge/React_19-FF4D4D?style=flat-square&logo=react&logoColor=white" alt="React 19" />
+    <img src="https://img.shields.io/badge/React_19-1E78FF?style=flat-square&logo=react&logoColor=white" alt="React 19" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/TenderPaw" title="Vite — Used in: Portfolio, TenderPaw">
-    <img src="https://img.shields.io/badge/Vite-FF4D4D?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+    <img src="https://img.shields.io/badge/Vite-1E78FF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/Portfolio" title="Tailwind CSS — Used in: Portfolio">
-    <img src="https://img.shields.io/badge/Tailwind_CSS-FF4D4D?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-1E78FF?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/Portfolio" title="Framer Motion — Used in: Portfolio">
-    <img src="https://img.shields.io/badge/Framer_Motion-FF4D4D?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+    <img src="https://img.shields.io/badge/Framer_Motion-1E78FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/Setu" title="Streamlit & Plotly — Used in: Setu (manager dashboard)">
-    <img src="https://img.shields.io/badge/Streamlit_%26_Plotly-FF4D4D?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit & Plotly" />
+    <img src="https://img.shields.io/badge/Streamlit_%26_Plotly-1E78FF?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit & Plotly" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/CallForRescue" title="MapLibre — Used in: CallForRescue (geospatial evacuation routing)">
-    <img src="https://img.shields.io/badge/MapLibre-FF4D4D?style=flat-square&logoColor=white" alt="MapLibre" />
+    <img src="https://img.shields.io/badge/MapLibre-1E78FF?style=flat-square&logoColor=white" alt="MapLibre" />
   </a>
   <br>
   <!-- Backend, Testing & QA -->
   <a href="https://github.com/Shubham-Chowdhury/CallForRescue" title="FastAPI — Used in: Hydra, CallForRescue">
-    <img src="https://img.shields.io/badge/FastAPI-FF7F7F?style=flat-square&logo=fastapi&logoColor=black" alt="FastAPI" />
+    <img src="https://img.shields.io/badge/FastAPI-7DD3FC?style=flat-square&logo=fastapi&logoColor=black" alt="FastAPI" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/career-os" title="Pydantic v2 — Used in: career-os">
-    <img src="https://img.shields.io/badge/Pydantic_v2-FF7F7F?style=flat-square&logo=pydantic&logoColor=black" alt="Pydantic v2" />
+    <img src="https://img.shields.io/badge/Pydantic_v2-7DD3FC?style=flat-square&logo=pydantic&logoColor=black" alt="Pydantic v2" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/Design-Thinking-Project" title="WebSockets — Used in: Design-Thinking-Project (CrowdPulse live driver alerts)">
-    <img src="https://img.shields.io/badge/WebSockets-FF7F7F?style=flat-square&logoColor=black" alt="WebSockets" />
+    <img src="https://img.shields.io/badge/WebSockets-7DD3FC?style=flat-square&logoColor=black" alt="WebSockets" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/career-os" title="Pytest — Used in: career-os (451 tests), Hydra (251 tests)">
-    <img src="https://img.shields.io/badge/Pytest-FF7F7F?style=flat-square&logo=pytest&logoColor=black" alt="Pytest" />
+    <img src="https://img.shields.io/badge/Pytest-7DD3FC?style=flat-square&logo=pytest&logoColor=black" alt="Pytest" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/career-os" title="Ruff & Mypy (strict) — Used in: career-os">
-    <img src="https://img.shields.io/badge/Ruff_%26_Mypy-FF7F7F?style=flat-square&logo=ruff&logoColor=black" alt="Ruff & Mypy" />
+    <img src="https://img.shields.io/badge/Ruff_%26_Mypy-7DD3FC?style=flat-square&logo=ruff&logoColor=black" alt="Ruff & Mypy" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/career-os" title="Playwright — Used in: career-os (visual QA)">
-    <img src="https://img.shields.io/badge/Playwright-FF7F7F?style=flat-square&logo=playwright&logoColor=black" alt="Playwright" />
+    <img src="https://img.shields.io/badge/Playwright-7DD3FC?style=flat-square&logo=playwright&logoColor=black" alt="Playwright" />
   </a>
   <br>
   <!-- AI, ML & Graph Intelligence -->
   <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="YOLOv8 & OpenCV — Used in: SpeedSense-EV (real-time speed sign detection)">
-    <img src="https://img.shields.io/badge/YOLOv8_%26_OpenCV-E50914?style=flat-square&logo=opencv&logoColor=white" alt="YOLOv8 & OpenCV" />
+    <img src="https://img.shields.io/badge/YOLOv8_%26_OpenCV-0033CC?style=flat-square&logo=opencv&logoColor=white" alt="YOLOv8 & OpenCV" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/CallForRescue" title="Gemini API — Used in: CallForRescue (structured AI evacuation briefing)">
-    <img src="https://img.shields.io/badge/Gemini_API-E50914?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
+    <img src="https://img.shields.io/badge/Gemini_API-0033CC?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/Setu" title="OpenAI API — Used in: Setu (AI event extraction)">
-    <img src="https://img.shields.io/badge/OpenAI_API-E50914?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
+    <img src="https://img.shields.io/badge/OpenAI_API-0033CC?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/Setu" title="scikit-learn — Used in: career-os, Setu">
-    <img src="https://img.shields.io/badge/scikit--learn-E50914?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+    <img src="https://img.shields.io/badge/scikit--learn-0033CC?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/Setu" title="Sentence Transformers & Pandas — Used in: Setu">
-    <img src="https://img.shields.io/badge/Sentence_Transformers_%26_Pandas-E50914?style=flat-square&logo=pandas&logoColor=white" alt="Sentence Transformers & Pandas" />
+    <img src="https://img.shields.io/badge/Sentence_Transformers_%26_Pandas-0033CC?style=flat-square&logo=pandas&logoColor=white" alt="Sentence Transformers & Pandas" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/Hydra" title="NetworkX & ONNX — Used in: Hydra (semantic graphs & local neural embeddings)">
-    <img src="https://img.shields.io/badge/NetworkX_%26_ONNX-E50914?style=flat-square&logo=onnx&logoColor=white" alt="NetworkX & ONNX" />
+    <img src="https://img.shields.io/badge/NetworkX_%26_ONNX-0033CC?style=flat-square&logo=onnx&logoColor=white" alt="NetworkX & ONNX" />
   </a>
   <br>
   <!-- Embedded & Hardware -->
   <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="ESP32 & PlatformIO — Used in: SpeedSense-EV (OLED, GPS, AsyncWebServer)">
-    <img src="https://img.shields.io/badge/ESP32_%26_PlatformIO-D32F2F?style=flat-square&logo=platformio&logoColor=white" alt="ESP32 & PlatformIO" />
+    <img src="https://img.shields.io/badge/ESP32_%26_PlatformIO-0D47A1?style=flat-square&logo=platformio&logoColor=white" alt="ESP32 & PlatformIO" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="Arduino & Raspberry Pi — Used in: SpeedSense-EV">
-    <img src="https://img.shields.io/badge/Arduino_%26_Raspberry_Pi-D32F2F?style=flat-square&logo=raspberrypi&logoColor=white" alt="Arduino & Raspberry Pi" />
+    <img src="https://img.shields.io/badge/Arduino_%26_Raspberry_Pi-0D47A1?style=flat-square&logo=raspberrypi&logoColor=white" alt="Arduino & Raspberry Pi" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="Google Colab — Used in: SpeedSense-EV (YOLOv8 training)">
-    <img src="https://img.shields.io/badge/Google_Colab-D32F2F?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab" />
+    <img src="https://img.shields.io/badge/Google_Colab-0D47A1?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab" />
   </a>
   <a href="https://github.com/Shubham-Chowdhury?tab=repositories" title="PostgreSQL — Database systems foundation">
-    <img src="https://img.shields.io/badge/PostgreSQL-D32F2F?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/PostgreSQL-0D47A1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   </a>
 </div>
 
@@ -224,14 +224,17 @@
 <h2 align="center">📊 GitHub Activity & Statistics</h2>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shubham-Chowdhury&theme=dark&background=0D1117&ring=FF2A2A&fire=FF4D4D&currStreakNum=FF2A2A&sideNums=FF7F7F&sideTitle=FF2A2A&dates=FF7F7F&border=FF2A2A&hide_border=false" alt="GitHub Streak" width="100%" style="max-width: 600px;" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shubham-Chowdhury&theme=dark&background=0D1117&ring=0A4BFF&fire=1E78FF&currStreakNum=7DD3FC&sideNums=7DD3FC&sideTitle=1E78FF&dates=7DD3FC&border=0A4BFF&hide_border=false" alt="GitHub Streak" width="100%" style="max-width: 600px;" />
 </div>
 
 <br>
 
+<!-- Activity Graph temporarily disabled: github-readme-activity-graph.vercel.app returns HTTP 402 Payment Required -->
+<!--
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shubham-Chowdhury&theme=react-dark&custom_title=GitHub%20Activity%20Graph&bg_color=0D1117&title_color=FF2A2A&line=FF2A2A&point=FF4D4D&area=true&area_color=FF7F7F" alt="Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shubham-Chowdhury&theme=react-dark&custom_title=GitHub%20Activity%20Graph&bg_color=0D1117&title_color=0A4BFF&line=1E78FF&point=7DD3FC&area=true&area_color=0A4BFF" alt="Activity Graph" width="100%" />
 </div>
+-->
 
 <br>
 
@@ -246,7 +249,7 @@
 -->
 
 <!-- <div align="center">
-  <img src="assets/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" style="border-radius: 8px; border: 1px solid #FF2A2A; box-shadow: 0 0 15px rgba(255, 42, 42, 0.3);" />
+  <img src="assets/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" style="border-radius: 8px; border: 1px solid #0A4BFF; box-shadow: 0 0 15px rgba(10, 75, 255, 0.3);" />
 </div>
 
 <br> -->
@@ -267,16 +270,16 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/shubham-141013-chowdhury/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-FF2A2A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A4BFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/X-FF4D4D?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+    <img src="https://img.shields.io/badge/X-1E78FF?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="https://www.instagram.com/10__shubham__10/?hl=en" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-FF7F7F?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-7DD3FC?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram" />
   </a>
   <a href="mailto:laptop.sc.me@gmail.com">
-    <img src="https://img.shields.io/badge/Email-FF2A2A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-0A4BFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
 
@@ -284,9 +287,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&custom_color_1=#8B0000&custom_color_2=#0D1117&height=120&section=footer">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&custom_color_1=#FF2A2A&custom_color_2=#1A0305&height=120&section=footer">
-    <img alt="Footer Waving Render" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&custom_color_1=#8B0000&custom_color_2=#0D1117&height=120&section=footer" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&custom_color_1=#0A2A88&custom_color_2=#0D1117&height=120&section=footer">
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&custom_color_1=#0A4BFF&custom_color_2=#07102B&height=120&section=footer">
+    <img alt="Footer Waving Render" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&custom_color_1=#0A2A88&custom_color_2=#0D1117&height=120&section=footer" width="100%">
   </picture>
 </div>
 
