@@ -153,6 +153,9 @@
   <a href="https://github.com/Shubham-Chowdhury/CallForRescue" title="Open CallForRescue repository"><img src="assets/project_callforrescue.svg" alt="CallForRescue" width="32%" /></a>&nbsp;
   <a href="https://github.com/Shubham-Chowdhury/Hydra" title="Open Hydra repository"><img src="assets/project_hydra.svg" alt="Hydra" width="32%" /></a>&nbsp;
   <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="Open SpeedSense-EV repository"><img src="assets/project_speedsense.svg" alt="SpeedSense-EV" width="32%" /></a>
+  <br><br>
+  <a href="https://github.com/Shubham-Chowdhury/Setu" title="Open Setu repository"><img src="assets/project_setu.svg" alt="Setu" width="32%" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/Portfolio" title="Open Portfolio repository"><img src="assets/project_portfolio.svg" alt="Portfolio" width="32%" /></a>
 </div>
 
 <br>
