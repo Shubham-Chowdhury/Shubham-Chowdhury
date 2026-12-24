@@ -5,11 +5,9 @@
 <br>
 <br>
 
-<h2 align="center">🛠️ Tech Stack & Skills</h2>
-
-<p align="center">
-  <sub><i>💡 Hover over any icon or badge to see the projects where I used it.</i></sub>
-</p>
+<div align="center">
+  <img src="assets/blue_flame_divider.svg" alt="" width="100%" />
+</div>
 
 <div align="center">
   <a href="https://github.com/Shubham-Chowdhury/DSA_CPP" title="C++ — Used in: DSA_CPP, SpeedSense-EV"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" height="48" /></a>
