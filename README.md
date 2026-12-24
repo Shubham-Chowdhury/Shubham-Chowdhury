@@ -24,42 +24,33 @@
 
 <br>
 
-<table width="100%" border="0" cellspacing="0" cellpadding="0">
-  <tr>
-    <td width="65%" valign="middle">
-      <h3>✨ About Me</h3>
-      <p>
-        B.Tech CSE (AI &amp; ML) student interested in <b>Artificial Intelligence, Machine Learning, and Machine Learning Research</b>.
-      </p>
-      <p>
-        Passionate about designing intelligent systems, exploring algorithms, and engineering solutions to real-world problems. Interested in the intersection of AI, computational intelligence, and emerging machine learning techniques.
-      </p>
-      <p>
-        Currently exploring deep learning, machine learning research, backend systems, and data structures &amp; algorithms.
-      </p>
-      <blockquote>
-        <p><b>Building systems, understanding fundamentals, and pushing the boundaries of intelligent computing.</b></p>
-      </blockquote>
-      <p>
-        <img src="https://img.shields.io/badge/Focus-Deep_Learning-0A4BFF?style=flat-square&labelColor=0D1117" alt="Deep Learning" />
-        <img src="https://img.shields.io/badge/Interest-ML_Research-1E78FF?style=flat-square&labelColor=0D1117" alt="ML Research" />
-        <img src="https://img.shields.io/badge/Core-Backend_Systems-0A4BFF?style=flat-square&labelColor=0D1117" alt="Backend Systems" />
-        <img src="https://img.shields.io/badge/Practice-DSA_%26_Algorithms-1E78FF?style=flat-square&labelColor=0D1117" alt="DSA & Algorithms" />
-      </p>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <a href="https://github.com/Shubham-Chowdhury" target="_blank" title="⚡ Click to visit Shubham's GitHub Profile">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/profile_avatar.jpg">
-          <source media="(prefers-color-scheme: light)" srcset="assets/hero_banner.jpg">
-          <img src="assets/profile_avatar.jpg" width="92%" style="border-radius: 20px; border: 2px solid #1E78FF; box-shadow: 0 0 25px rgba(10, 75, 255, 0.6); margin-bottom: 8px;" alt="Shubham Chowdhury Avatar" />
-        </picture>
-      </a>
-      <br>
-      <img src="https://img.shields.io/badge/CSE_(AI/ML)-Student-0A4BFF?style=for-the-badge&logo=github&logoColor=white" alt="CSE AI/ML Badge" />
-    </td>
-  </tr>
-</table>
+<h2 align="center">✨ About Me</h2>
+
+<p align="center">
+  B.Tech CSE (AI &amp; ML) student interested in <b>Artificial Intelligence, Machine Learning, and Machine Learning Research</b>.
+</p>
+
+<p align="center">
+  Passionate about designing intelligent systems, exploring algorithms, and engineering solutions to real-world problems. Interested in the intersection of AI, computational intelligence, and emerging machine learning techniques.
+</p>
+
+<p align="center">
+  Currently exploring deep learning, machine learning research, backend systems, and data structures &amp; algorithms.
+</p>
+
+<div align="center">
+  <blockquote>
+    <p><b>Building systems, understanding fundamentals, and pushing the boundaries of intelligent computing.</b></p>
+  </blockquote>
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CSE_(AI/ML)-Student-0A4BFF?style=for-the-badge&logo=github&logoColor=white" alt="CSE AI/ML Badge" />
+  <img src="https://img.shields.io/badge/Focus-Deep_Learning-0A4BFF?style=flat-square&labelColor=0D1117" alt="Deep Learning" />
+  <img src="https://img.shields.io/badge/Interest-ML_Research-1E78FF?style=flat-square&labelColor=0D1117" alt="ML Research" />
+  <img src="https://img.shields.io/badge/Core-Backend_Systems-0A4BFF?style=flat-square&labelColor=0D1117" alt="Backend Systems" />
+  <img src="https://img.shields.io/badge/Practice-DSA_%26_Algorithms-1E78FF?style=flat-square&labelColor=0D1117" alt="DSA & Algorithms" />
+</p>
 
 <br>
 
