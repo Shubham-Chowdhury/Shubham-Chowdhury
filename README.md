@@ -111,14 +111,6 @@
 
 <br>
 
-<div align="center">
-  <a href="https://github.com/Shubham-Chowdhury"><img src="https://komarev.com/ghpvc/?username=Shubham-Chowdhury&color=64748B&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" /></a>
-  <a href="https://github.com/Shubham-Chowdhury?tab=followers"><img src="https://img.shields.io/github/followers/Shubham-Chowdhury?label=FOLLOWERS&logo=github&style=for-the-badge&color=94A3B8&labelColor=0D1117" alt="GitHub Followers" /></a>
-  <a href="https://github.com/Shubham-Chowdhury?tab=repositories"><img src="https://img.shields.io/github/stars/Shubham-Chowdhury?label=TOTAL+STARS&logo=github&style=for-the-badge&color=E2E8F0&labelColor=0D1117" alt="GitHub Stars" /></a>
-</div>
-
-<br>
-
 <h2 align="center">About Me</h2>
 
 <p align="center">
@@ -150,6 +142,14 @@
   <img src="https://img.shields.io/badge/Core-Backend_Systems-E2E8F0?style=flat-square&labelColor=0D1117" alt="Backend Systems" />
   <img src="https://img.shields.io/badge/Practice-DSA_%26_Algorithms-94A3B8?style=flat-square&labelColor=0D1117" alt="DSA & Algorithms" />
 </p>
+
+<br>
+
+<div align="center">
+  <a href="https://github.com/Shubham-Chowdhury"><img src="https://komarev.com/ghpvc/?username=Shubham-Chowdhury&color=64748B&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" /></a>
+  <a href="https://github.com/Shubham-Chowdhury?tab=followers"><img src="https://img.shields.io/github/followers/Shubham-Chowdhury?label=FOLLOWERS&logo=github&style=for-the-badge&color=94A3B8&labelColor=0D1117" alt="GitHub Followers" /></a>
+  <a href="https://github.com/Shubham-Chowdhury?tab=repositories"><img src="https://img.shields.io/github/stars/Shubham-Chowdhury?label=TOTAL+STARS&logo=github&style=for-the-badge&color=E2E8F0&labelColor=0D1117" alt="GitHub Stars" /></a>
+</div>
 
 <br>
 
