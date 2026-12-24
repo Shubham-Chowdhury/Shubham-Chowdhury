@@ -5,9 +5,7 @@
 <br>
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF2A2A&center=true&vCenter=true&width=600&lines=%F0%9F%9A%80+CSE+(AI%2FML)+Student;%F0%9F%92%BB+Learning+DSA+%26+C%2B%2B;%F0%9F%A4%96+Exploring+AI+%26+Machine+Learning;%F0%9F%A7%A0+Building+Strong+Problem-Solving+Skills;%F0%9F%94%A7+Building+Practical+Software+Projects;%F0%9F%8E%AF+Aspiring+Software+Engineer" alt="Typing SVG" />
-  </a>
+  <img src="assets/shubham_glow.svg" alt="Shubham" width="55%" />
 </div>
 
 <br>
