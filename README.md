@@ -218,7 +218,9 @@
 <br>
 
 <div align="center">
-  <img src="assets/bye_wave.gif" alt="Bye" width="260" />
+  <img src="assets/bye_wave.gif" alt="Bye" height="140" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/cat_wave.gif" alt="Animated Cat" height="140" />&nbsp;&nbsp;&nbsp;
+  <img src="assets/pixel_cat.jpg" alt="Pixel Cat" height="140" />
 </div>
 
 <br>
