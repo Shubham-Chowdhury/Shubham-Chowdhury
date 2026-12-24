@@ -111,27 +111,23 @@
 
 <br>
 
-<p align="center">
-  B.Tech CSE (AI &amp; ML) student interested in <b>Artificial Intelligence, Machine Learning, and Machine Learning Research</b>.
-</p>
+<h3 align="center">
+  B.Tech CSE (AI &amp; ML) student interested in Artificial Intelligence, Machine Learning, and Machine Learning Research.
+</h3>
 
-<p align="center">
+<h3 align="center">
   Passionate about designing intelligent systems, exploring algorithms, and engineering solutions to real-world problems. Interested in the intersection of AI, computational intelligence, and emerging machine learning techniques.
-</p>
+</h3>
 
-<p align="center">
+<h3 align="center">
   Currently exploring deep learning, machine learning research, backend systems, and data structures &amp; algorithms.
-</p>
+</h3>
 
 <div align="center">
   <blockquote>
-    <p><b>Building systems, understanding fundamentals, and pushing the boundaries of intelligent computing.</b></p>
+    <h3 align="center">Building systems, understanding fundamentals, and pushing the boundaries of intelligent computing.</h3>
   </blockquote>
 </div>
-
-<p align="center">
-  <i>You can also call me <b>ShadeC</b></i>
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/CSE_(AI/ML)-Student-CBD5E1?style=for-the-badge&logo=github&logoColor=black&labelColor=0D1117" alt="CSE AI/ML Badge" />
@@ -148,6 +144,12 @@
   <a href="https://github.com/Shubham-Chowdhury?tab=followers"><img src="https://img.shields.io/github/followers/Shubham-Chowdhury?label=FOLLOWERS&logo=github&style=for-the-badge&color=94A3B8&labelColor=0D1117" alt="GitHub Followers" /></a>
   <a href="https://github.com/Shubham-Chowdhury?tab=repositories"><img src="https://img.shields.io/github/stars/Shubham-Chowdhury?label=TOTAL+STARS&logo=github&style=for-the-badge&color=E2E8F0&labelColor=0D1117" alt="GitHub Stars" /></a>
 </div>
+
+<br>
+
+<p align="center">
+  <i>You can also call me <b>ShadeC</b></i>
+</p>
 
 <br>
 
