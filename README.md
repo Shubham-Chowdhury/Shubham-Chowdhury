@@ -104,7 +104,8 @@
 <br>
 
 <div align="center">
-  <img src="assets/intro_header_silver.svg" alt="Hi I am Shubham Chowdhury" width="90%" />
+  <sub>Hi, I am</sub>
+  <h1 align="center">Shubham Chowdhury</h1>
 </div>
 
 <br>
