@@ -88,6 +88,20 @@
 </div>
 
 <br>
+<br>
+
+<div align="center">
+  <img src="assets/silver_flame_divider.svg" alt="" width="100%" />
+</div>
+
+<br>
+<br>
+
+<div align="center">
+  <img src="assets/hero_animation_silver.gif" alt="Shubham Chowdhury Monochrome Hero Animation" width="100%" style="border-radius: 12px; width: 100%; height: 280px; max-height: 280px; object-fit: cover; box-shadow: 0 8px 32px rgba(226, 232, 240, 0.35);" />
+</div>
+
+<br>
 
 <div align="center">
   <img src="assets/shubham_chowdhury_glow.svg" alt="Shubham Chowdhury" width="75%" />
@@ -124,11 +138,11 @@
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CSE_(AI/ML)-Student-0A4BFF?style=for-the-badge&logo=github&logoColor=white" alt="CSE AI/ML Badge" />
-  <img src="https://img.shields.io/badge/Focus-Deep_Learning-0A4BFF?style=flat-square&labelColor=0D1117" alt="Deep Learning" />
-  <img src="https://img.shields.io/badge/Interest-ML_Research-1E78FF?style=flat-square&labelColor=0D1117" alt="ML Research" />
-  <img src="https://img.shields.io/badge/Core-Backend_Systems-0A4BFF?style=flat-square&labelColor=0D1117" alt="Backend Systems" />
-  <img src="https://img.shields.io/badge/Practice-DSA_%26_Algorithms-1E78FF?style=flat-square&labelColor=0D1117" alt="DSA & Algorithms" />
+  <img src="https://img.shields.io/badge/CSE_(AI/ML)-Student-CBD5E1?style=for-the-badge&logo=github&logoColor=black&labelColor=0D1117" alt="CSE AI/ML Badge" />
+  <img src="https://img.shields.io/badge/Focus-Deep_Learning-E2E8F0?style=flat-square&labelColor=0D1117" alt="Deep Learning" />
+  <img src="https://img.shields.io/badge/Interest-ML_Research-94A3B8?style=flat-square&labelColor=0D1117" alt="ML Research" />
+  <img src="https://img.shields.io/badge/Core-Backend_Systems-E2E8F0?style=flat-square&labelColor=0D1117" alt="Backend Systems" />
+  <img src="https://img.shields.io/badge/Practice-DSA_%26_Algorithms-94A3B8?style=flat-square&labelColor=0D1117" alt="DSA & Algorithms" />
 </p>
 
 <br>
