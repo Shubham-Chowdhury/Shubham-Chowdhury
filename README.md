@@ -146,6 +146,16 @@
 </div>
 
 <br>
+
+<h2 align="center">Featured Projects</h2>
+
+<div align="center">
+  <a href="https://github.com/Shubham-Chowdhury/CallForRescue" title="Open CallForRescue repository"><img src="assets/project_callforrescue.svg" alt="CallForRescue" width="32%" /></a>&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/Hydra" title="Open Hydra repository"><img src="assets/project_hydra.svg" alt="Hydra" width="32%" /></a>&nbsp;
+  <a href="https://github.com/Shubham-Chowdhury/SpeedSense-EV" title="Open SpeedSense-EV repository"><img src="assets/project_speedsense.svg" alt="SpeedSense-EV" width="32%" /></a>
+</div>
+
+<br>
 <br>
 
 <h2 align="center">📊 GitHub Activity & Statistics</h2>
