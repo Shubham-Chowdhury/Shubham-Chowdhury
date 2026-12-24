@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero_animation.gif" alt="Shubham Chowdhury Hero Animation" width="100%" style="border-radius: 12px; width: 100%; height: 280px; max-height: 280px; object-fit: cover; box-shadow: 0 8px 32px rgba(255, 42, 42, 0.4);" />
+  <img src="assets/hero_animation_blue_rose.gif" alt="Shubham Chowdhury Hero Animation" width="100%" style="border-radius: 12px; width: 100%; height: 280px; max-height: 280px; object-fit: cover; box-shadow: 0 8px 32px rgba(255, 42, 42, 0.4);" />
 </div>
 
 <br>
