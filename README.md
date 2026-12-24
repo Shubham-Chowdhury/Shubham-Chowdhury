@@ -206,21 +206,19 @@
 
 
 
-<h2 align="center">📫 Let's Connect & Collaborate</h2>
+<h2 align="center">Let's Connect & Collaborate</h2>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/shubham-141013-chowdhury/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A4BFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/X-1E78FF?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://www.instagram.com/10__shubham__10/?hl=en" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-7DD3FC?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram" />
-  </a>
-  <a href="mailto:laptop.sc.me@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0A4BFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/shubham-141013-chowdhury/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A4BFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="#" target="_blank"><img src="https://img.shields.io/badge/X-1E78FF?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>&nbsp;
+  <a href="https://www.instagram.com/10__shubham__10/?hl=en" target="_blank"><img src="https://img.shields.io/badge/Instagram-7DD3FC?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram" /></a>&nbsp;
+  <a href="mailto:laptop.sc.me@gmail.com"><img src="https://img.shields.io/badge/Email-0A4BFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="assets/bye_wave.gif" alt="Bye" width="260" />
 </div>
 
 <br>
